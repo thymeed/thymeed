@@ -1,4 +1,5 @@
 # Thymeed
+[ORCID](https://orcid.org/0009-0007-2351-2374)
 
 I build local-first apps, AI agent tooling and small, pre-registered research projects. I build with AI coding agents under a review-and-test loop I control.
 
@@ -23,4 +24,4 @@ I build local-first apps, AI agent tooling and small, pre-registered research pr
 - [cubrid-mcp-server #369](https://github.com/cubrid-lab/cubrid-mcp-server/pull/369), [#374](https://github.com/cubrid-lab/cubrid-mcp-server/pull/374): config tests
 - [octofs #16](https://github.com/Muvon/octofs/pull/16): first unit tests for `request_ctx` (Rust)
 
-Rust · TypeScript · Python · Tauri · Electron · React · LangGraph · Docker · Ollama
+Rust · TypeScript · Python · Lean 4 · Tauri · Electron · React · LangGraph · Docker · Ollama
