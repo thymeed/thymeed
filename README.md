@@ -11,6 +11,7 @@ I build local-first apps, AI agent tooling and small, pre-registered research pr
 
 ## Research
 
+- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24674739.svg)](https://doi.org/10.5281/zenodo.24674739) **Three-colour Rado numbers for ax + by = (a − b)z** (preprint, v1.0.0, 2026): exact values of R₃ for 31 equations (26 with no earlier source found), with dual-encoder LRAT/cake_lpr upper-bound proofs and a Lean 4 constructive lower bound for odd a ≥ 3.
 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24189909.svg)](https://doi.org/10.5281/zenodo.24189909) **Three-colour Rado numbers for ax + by = cz with three distinct coefficients** (preprint, v3.1, 2026): exact values of R₃ for 73 equations, with upper bounds backed by LRAT proofs from two independent SAT encodings and checked by the formally verified checker cake_lpr.
 - **[ssm-state-quantization](https://github.com/thymeed/ssm-state-quantization)**: pre-registered experiments on rounding Mamba-2's recurrent state.
 - **[replication-criterion](https://github.com/thymeed/replication-criterion)**: a pre-registered feasibility analysis of machine self-replication.
