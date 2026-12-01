@@ -1,27 +1,27 @@
 # Thymeed
 [ORCID](https://orcid.org/0009-0007-2351-2374)
 
-I build local-first apps, AI agent tooling and small, pre-registered research projects. I build with AI coding agents under a review-and-test loop I control.
+Systems engineer and independent researcher working on agent infrastructure, formal verification, and deterministic tooling in TypeScript, Python, Rust, and Lean 4.
 
-## Projects
+## Verification & Research
 
-- **[agent-workshop](https://github.com/thymeed/agent-workshop)** · Electron: a desktop dashboard that shows how a multi-agent coding session routes work across models. [Download](https://github.com/thymeed/agent-workshop/releases/latest)
-- **[agent-loop](https://github.com/thymeed/agent-loop)** · Python + LangGraph: a lead, worker and reviewer loop on local Ollama models. Model-written code runs in a locked-down Docker sandbox and cannot pass a failing test.
-- **[Squirrow](https://github.com/thymeed/Squirrow)** · React + TypeScript: a local-first memory manager for AI chats. No account needed, and your data stays in your browser. [Live demo](https://squirrow.vercel.app/)
-- **[autolab](https://github.com/thymeed/autolab)**: agents that plan, run and review small, pre-registered ML experiments.
-
-## Research
-
-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24674739.svg)](https://doi.org/10.5281/zenodo.24674739) **Three-colour Rado numbers for ax + by = (a − b)z** (preprint, v1.0.0, 2026): exact values of R₃ for 31 equations (26 with no earlier source found), with dual-encoder LRAT/cake_lpr upper-bound proofs and a Lean 4 constructive lower bound for odd a ≥ 3.
-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24189909.svg)](https://doi.org/10.5281/zenodo.24189909) **Three-colour Rado numbers for ax + by = cz with three distinct coefficients** (preprint, v3.1, 2026): exact values of R₃ for 73 equations, with upper bounds backed by LRAT proofs from two independent SAT encodings and checked by the formally verified checker cake_lpr.
-- **[ssm-state-quantization](https://github.com/thymeed/ssm-state-quantization)**: pre-registered experiments on rounding Mamba-2's recurrent state.
-- **[replication-criterion](https://github.com/thymeed/replication-criterion)**: a pre-registered feasibility analysis of machine self-replication.
+- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24674738.svg)](https://doi.org/10.5281/zenodo.24674738) **Three-colour Rado numbers for `ax + by = (a - b)z`** (2026): 31 exact values of `R_3` (26 with no earlier source found); each certified by a checked colouring and an LRAT proof accepted by `cake_lpr`, and cross-checked with a second SAT encoder. A constructive lower bound for odd `a` is proved in core Lean 4 (no Mathlib).
+- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24189909.svg)](https://doi.org/10.5281/zenodo.24189909) **Three-colour Rado numbers for `ax + by = cz` with three distinct coefficients** (2026): exact values for 73 equations, each with a checked colouring and unsatisfiability proofs from two independent SAT encodings, all accepted by `cake_lpr`. Separately certifies `R_3(11x + 7y = 8z) = 464` with one encoder via a 243-cube decomposition (198.5 GiB of proofs not deposited, hashes only).
+- **[ssm-state-quantization](https://github.com/thymeed/ssm-state-quantization)** · Python, PyTorch, Mamba-2: post-training quantization of Mamba-2's recurrent state, using a custom sequential scan (max logit delta 1.1 × 10⁻³) and paired bootstrap confidence intervals across decay bands.
+- **[replication-criterion](https://github.com/thymeed/replication-criterion)** · Python: pre-registered criterion that a machine is self-replicating only if it can produce every subsystem whose failure would stop replication, starting from a stated bootstrap kit and using only its environment; applied across control, power, and gain; every leg ends at an unmeasured quantity, not a demonstrated impossibility.
 
 ## Merged open-source work
 
-- [goose #12993](https://github.com/aaif-goose/goose/pull/12993), [#13487](https://github.com/aaif-goose/goose/pull/13487): custom providers keep image support after a rename, with one vision lookup shared by the SDK and provider registry
-- [repowise #4729](https://github.com/repowise-dev/repowise/pull/4729), [#4806](https://github.com/repowise-dev/repowise/pull/4806), [#4350](https://github.com/repowise-dev/repowise/pull/4350): Dapr pub/sub topic extraction across five languages, plus a flaky-test fix
-- [cubrid-mcp-server #369](https://github.com/cubrid-lab/cubrid-mcp-server/pull/369), [#374](https://github.com/cubrid-lab/cubrid-mcp-server/pull/374): config tests
-- [octofs #16](https://github.com/Muvon/octofs/pull/16): first unit tests for `request_ctx` (Rust)
+- **[goose #12993](https://github.com/aaif-goose/goose/pull/12993), [#13487](https://github.com/aaif-goose/goose/pull/13487)** (Rust): preserved image support for renamed custom providers by sharing catalog-aware vision lookup between the SDK and the provider registry.
+- **[repowise #4729](https://github.com/repowise-dev/repowise/pull/4729), [#4806](https://github.com/repowise-dev/repowise/pull/4806), [#4350](https://github.com/repowise-dev/repowise/pull/4350)** (Python): added Dapr pub/sub topic extraction across .NET, Java, JavaScript, Python, and Go, and fixed a flaky repo-timeout test on slow runners.
+- **[octofs #16](https://github.com/Muvon/octofs/pull/16)** (Rust): added the initial unit tests for `request_ctx` (hint dedupe, scoping, and view-cache access).
+- **[cubrid-mcp-server #369](https://github.com/cubrid-lab/cubrid-mcp-server/pull/369), [#374](https://github.com/cubrid-lab/cubrid-mcp-server/pull/374)** (Python): added configuration tests for boolean aliases and for named connections not inheriting bare settings.
 
-Rust · TypeScript · Python · Lean 4 · Tauri · Electron · React · LangGraph · Docker · Ollama
+## Systems & Agent Infrastructure
+
+- **[agent-workshop](https://github.com/thymeed/agent-workshop)** · Node.js, Electron, SSE: in-process live telemetry bridge and session replay for Cursor Agents and Claude Code, with a secret-redacting JSONL event log, loopback Host/Origin checks, and Playwright CI. [Download](https://github.com/thymeed/agent-workshop/releases/latest)
+- **[agent-loop](https://github.com/thymeed/agent-loop)** · Python, LangGraph, Docker: lead–worker–reviewer loop in which a locked-down container sandbox and deterministic checks, not the models, decide what passes.
+- **[Squirrow](https://github.com/thymeed/Squirrow)** · TypeScript, React, Vite: local-first, offline memory manager with a React-free `src/core`, storage behind a `Repository` interface, single-boundary parsing (`parseSnapshot`), and o200k token-budget packing (Auto-pick with the real tokenizer takes 1.9 s at 50,000 entries in the Node benchmark). [Live app](https://squirrow.thymeed.workers.dev)
+- **[autolab](https://github.com/thymeed/autolab)** · Python, PyTorch: pre-registered ML experiment harness: the question and the effect-size rule for a finding are fixed before any run.
+
+TypeScript · Python · Rust · Lean 4 · JavaScript · Electron · React · LangGraph · PyTorch · Docker · SAT/LRAT
