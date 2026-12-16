@@ -13,9 +13,11 @@ Systems engineer and independent researcher working on agent infrastructure, for
 ## Merged open-source work
 
 - **[goose #12993](https://github.com/aaif-goose/goose/pull/12993), [#13487](https://github.com/aaif-goose/goose/pull/13487)** (Rust): preserved image support for renamed custom providers by sharing catalog-aware vision lookup between the SDK and the provider registry.
+- **[goose #14200](https://github.com/aaif-goose/goose/pull/14200)** (Rust): started a fresh OpenTelemetry trace for each ACP prompt that arrives without a `traceparent`, so turns no longer nest under one long trace; added a regression test that checks each turn starts a root trace.
 - **[repowise #4729](https://github.com/repowise-dev/repowise/pull/4729), [#4806](https://github.com/repowise-dev/repowise/pull/4806), [#4350](https://github.com/repowise-dev/repowise/pull/4350)** (Python): added Dapr pub/sub topic extraction across .NET, Java, JavaScript, Python, and Go, and fixed a flaky repo-timeout test on slow runners.
 - **[octofs #16](https://github.com/Muvon/octofs/pull/16)** (Rust): added the initial unit tests for `request_ctx` (hint dedupe, scoping, and view-cache access).
 - **[cubrid-mcp-server #369](https://github.com/cubrid-lab/cubrid-mcp-server/pull/369), [#374](https://github.com/cubrid-lab/cubrid-mcp-server/pull/374)** (Python): added configuration tests for boolean aliases and for named connections not inheriting bare settings.
+- **[PolyStrata #716](https://github.com/simplexai-labs/PolyStrata/pull/716)** (benchmark data): contributed RTX 3070 results from the project's benchmark protocol, shipped in release v0.2.20-poly.15.
 
 ## Systems & Agent Infrastructure
 
